@@ -1,0 +1,3 @@
+-D ada
+--macro nullSafety("adacompiler")
+--macro adacompiler.AdaCompilerInit.init()

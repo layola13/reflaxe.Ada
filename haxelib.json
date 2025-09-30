@@ -1,0 +1,28 @@
+{
+  "name": "reflaxe.ada",
+  "version": "0.1.0",
+  "description": "An Ada target for Haxe that generates Ada 2012 compliant code.",
+  "url": "https://github.com/YourName/reflaxe.Ada",
+  "license": "MIT",
+  "tags": [
+    "custom-target",
+    "ada",
+    "reflaxe",
+    "macro",
+    "compiler",
+    "target",
+    "native",
+    "metadata"
+  ],
+  "dependencies": {
+    "reflaxe": "git:https://github.com/SomeRanDev/reflaxe"
+  },
+  "classPath": "src/",
+  "releasenote": "Initial release of Reflaxe/Ada compiler.",
+  "contributors": ["YourName"],
+  "reflaxe": {
+    "name": "Ada",
+    "abbv": "ada",
+    "stdPaths": ["std", "std/ada/_std"]
+  }
+}

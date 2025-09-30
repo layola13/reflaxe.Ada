@@ -1,0 +1,6 @@
+-cp src
+-main Game  
+-lib reflaxe.ada
+-D ada
+-D ada-output=out
+
